@@ -1,6 +1,9 @@
 # Details
 RAG AI Chatbot.
 
+# AI Agent Architecture
+![AI Agent Architecture Diagram](FlowDiagram.png)
+
 # Install python requirements
 pip install -r requirements.txt
 
